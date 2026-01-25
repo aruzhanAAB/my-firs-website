@@ -3,39 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kangaroo Prep - Flash Cards B2</title>
+    <title>Kangaroo Flashcards Pro 2026</title>
+    <!-- Подключаем наш файл стилей -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <div class="container">
-        <h1>Preparation for the Kangaroo</h1>
-            <div class="grid"></div>
-                    <div class="card-container">
-                        <div class="card">
-                           <div class="front">
-                               <p>Nevertheless</p>
-                              <span>click to know translation</span>
-                            </div>
-                           <div class="back">
-                              <p>тем не менее</p>
-                              <p class="examle">Example: Nevertheless, she continued her work.</p>
-                           </div>
-                        </div>
-                    </div>  
+        <h1>Kangaroo Preparation</h1>
+
+        <!-- Форма для добавления новых слов -->
+        <div class="input-section">
+            <input type="text" id="wordInput" placeholder="English Word">
+            <input type="text" id="translationInput" placeholder="Translation">
+            <input type="text" id="exampleInput" placeholder="Example sentence">
+            <button id="addBtn">Add Flashcard</button>
+        </div>
+
+        <!-- Сетка, в которую JS будет вставлять карточки -->
+        <div id="flashcards-grid" class="grid"></div>
     </div>
 
-                <div class="card-container">
-                    <div class="card">
-                        <div class="front">
-                            <p> Consequently</p>
-                            <span class="hint">click to know translation</span>
-                        </div>
-                        <div class="back">
-                            <p>Следовательно</p>
-                            <p class="example">"Consequently, the price fell.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Подключаем наш файл логики -->
+    <script src="script.js"></script>
 </body>
 </html>
